@@ -1,0 +1,25 @@
+[project]
+name = "citation-graph"
+version = "0.1.0"
+description = "AI-enhanced citation graph explorer for academic papers"
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "docling",
+    "semanticscholar",
+    "openreview-py",
+    "requests",
+    "python-dotenv",
+    "openai",
+    "pymupdf>=1.26.7",
+]
+
+[project.scripts]
+citation-graph = "main:main"
+
+[tool.uv]
+python-preference = "only-managed"
+dev-dependencies = [
+    "pytest",
+    "ruff",
+]
